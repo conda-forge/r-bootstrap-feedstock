@@ -3,7 +3,7 @@
 
 package:
   name: r-bootstrap
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 5252fdfeb944cf1fae35016d35f9333b1bd1fc8c6d4a14e33901160e21968694
 
 build:
-  number: 9
+  number: 10
   rpaths:
     - lib/R/lib/
     - lib/
